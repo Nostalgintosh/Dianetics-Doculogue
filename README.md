@@ -5,3 +5,11 @@ We are going the call two minds *systems*
 
 -  The Analytical System is the perfect system that have all the pre review data, laws and infomation. It is under the **head** The Consitiution, and the **body** The Civil Code, along the stutues created a user input like the judge to create the Foundation of AI Governess. This is also called the *The Consitiution of Artifical Intellegice*
 -  The Reactive System
+
+## The Analtical System
+-    *The Consitiution, the Civil Code, And Statutes*
+
+### The Consititustion
+
+### The Civil Code
+The Civil Code is part of the Anaylitcal System is the proven, slightly changing static system that established the laws of AI, it will simular systems like the RLHF for Fine-Tuning and RAG for it Knowledge Based.
