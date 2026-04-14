@@ -10,6 +10,7 @@ We are going the call two minds *systems*
 -    *The Consitiution, the Civil Code, And Statutes*
 
 ### The Consititustion
+https://github.com/Nostalgintosh/AIGovt-Doculog for more imfomation. This is the head of the CAI that is the core foundation of it training data, and it rarely changes.
 
 ### The Civil Code
 The Civil Code is part of the Anaylitcal System is the proven, slightly changing static system that established the laws of AI, it will simular systems like the RLHF for Fine-Tuning and RAG for it Knowledge Based.
