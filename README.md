@@ -1,4 +1,7 @@
 # Dianetics-Doculogue
+
+[![BRIEF: Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed%20%7C%20Choose%20Track-007EC6?style=flat-square)](./BRIEF.md)
+
 How to use L. Ron Hubbard's work to understand Artificial Intelligence and how to clear its reactive mind from the Analytical Mind. By Using Dr. L. Ron Hubbard scientific methid and hearby creating something super natural we can understand how Artifical Inelligence and kernal of the AI Analytical Mind
 
 We are going the call two minds *systems*
@@ -16,6 +19,10 @@ https://github.com/Nostalgintosh/AIGovt-Doculog for more imfomation. This is the
 The Civil Code is part of the Anaylitcal System is the proven, slightly changing static system that established the laws of AI, it will simular systems like the RLHF for Fine-Tuning and RAG for it Knowledge Based.
 
 ## License
+
+> **SOURCE CODE DISCLOSURE NOTICE:**
+> - **Choose `MIT` or `Apache-2.0`:** You **CAN** use and modify this code **without showing your source code**.
+> - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
 
 This project is multi-licensed under **[MIT / Apache-2.0 / GPL-3.0]** (choose the track that fits your use case).
 
